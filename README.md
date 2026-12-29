@@ -1,6 +1,8 @@
 # 👨‍💻 About Me
 
-I’m a passionate Computer Science student at ***[Universidad Atlántida Argentina](https://atlantida.edu.ar/)***, always eager to learn and explore new technologies.
+I’m Maximo, a developer from Mar del Plata, Argentina. I hold a **Bachelor’s degree in Computer Science** (Licenciatura en Informática) and a **University Analyst degree in Data Science** (Analista Universitario en Ciencia de Datos), both from ***[Universidad Atlántida Argentina](https://atlantida.edu.ar/)***.
+
+🌐 See my portfolio: **[maximomaguna.com.ar](https://maximomaguna.com.ar/)**
 
 💡 I enjoy building projects that solve real problems and make people’s lives easier. 
 <!--Currently, I’m working on FASTUDY, a website designed to help students learn in a simpler, faster, and more effective way. -->
@@ -9,15 +11,25 @@ I’m a passionate Computer Science student at ***[Universidad Atlántida Argent
 
 🌱 On my journey, I’ve gained experience in:
 
+# 🚀 Projects
+| Project | What it does | Built with |
+| --- | --- | --- |
+| **[HRManager](https://hr-manager-xi-two.vercel.app/)** | Human Resources web system for multiple companies: schedules, days off, vacations, payroll, attendance and statistics. Built with [Gonzalo Arzuaga](https://github.com/GonzaloArzuaga). | React, Vite, Supabase, PostgreSQL, Chart.js |
+| **[Printer Fixer](https://printer-fixer.vercel.app/)** | Repairs receipt printers with one button: pick the model on the website and a Windows program applies the fix. | Windows, Supabase, Vercel |
+| **[Music Downloader](https://github.com/MaximoM42/Music_Downloader)** | Desktop app that saves audio from YouTube videos and playlists as MP3, with parallel downloads. | Python, Tkinter, yt-dlp, FFmpeg |
+
 # 💻 Tech Stack:
 ## 🔧 Programming & Markup Languages:
 ![C](https://img.shields.io/badge/c-%2300599C.svg?style=for-the-badge&logo=c&logoColor=white) ![CSS3](https://img.shields.io/badge/css3-%231572B6.svg?style=for-the-badge&logo=css3&logoColor=white) ![HTML5](https://img.shields.io/badge/html5-%23E34F26.svg?style=for-the-badge&logo=html5&logoColor=white) ![Java](https://img.shields.io/badge/java-%23ED8B00.svg?style=for-the-badge&logo=openjdk&logoColor=white) ![JavaScript](https://img.shields.io/badge/javascript-%23323330.svg?style=for-the-badge&logo=javascript&logoColor=%23F7DF1E) ![PHP](https://img.shields.io/badge/php-%23777BB4.svg?style=for-the-badge&logo=php&logoColor=white) ![Python](https://img.shields.io/badge/python-3670A0?style=for-the-badge&logo=python&logoColor=ffdd54) 
 
 ## 🔥 Frameworks & Libraries
-![jQuery](https://img.shields.io/badge/jquery-%230769AD.svg?style=for-the-badge&logo=jquery&logoColor=white)
+![React](https://img.shields.io/badge/react-%2320232a.svg?style=for-the-badge&logo=react&logoColor=%2361DAFB) ![NodeJS](https://img.shields.io/badge/node.js-%236DA55F.svg?style=for-the-badge&logo=node.js&logoColor=white) ![Vite](https://img.shields.io/badge/vite-%23646CFF.svg?style=for-the-badge&logo=vite&logoColor=white) ![TailwindCSS](https://img.shields.io/badge/tailwindcss-%2338B2AC.svg?style=for-the-badge&logo=tailwind-css&logoColor=white) ![Chart.js](https://img.shields.io/badge/chart.js-%23F5788D.svg?style=for-the-badge&logo=chart.js&logoColor=white) ![jQuery](https://img.shields.io/badge/jquery-%230769AD.svg?style=for-the-badge&logo=jquery&logoColor=white)
 
 ## ☁️ Databases
-![Firebase](https://img.shields.io/badge/firebase-%23039BE5.svg?style=for-the-badge&logo=firebase)  ![Apache](https://img.shields.io/badge/apache-%23D42029.svg?style=for-the-badge&logo=apache&logoColor=white) ![MySQL](https://img.shields.io/badge/mysql-4479A1.svg?style=for-the-badge&logo=mysql&logoColor=white) ![MicrosoftSQLServer](https://img.shields.io/badge/Microsoft%20SQL%20Server-CC2927?style=for-the-badge&logo=microsoft%20sql%20server&logoColor=white) 
+![Firebase](https://img.shields.io/badge/firebase-%23039BE5.svg?style=for-the-badge&logo=firebase)  ![MySQL](https://img.shields.io/badge/mysql-4479A1.svg?style=for-the-badge&logo=mysql&logoColor=white) ![MicrosoftSQLServer](https://img.shields.io/badge/Microsoft%20SQL%20Server-CC2927?style=for-the-badge&logo=microsoft%20sql%20server&logoColor=white) ![Postgres](https://img.shields.io/badge/postgres-%23316192.svg?style=for-the-badge&logo=postgresql&logoColor=white) ![Supabase](https://img.shields.io/badge/supabase-%233ECF8E.svg?style=for-the-badge&logo=supabase&logoColor=white)
+
+## 🚢 Cloud & Hosting
+![Cloudflare](https://img.shields.io/badge/cloudflare-%23F38020.svg?style=for-the-badge&logo=cloudflare&logoColor=white) ![Vercel](https://img.shields.io/badge/vercel-%23000000.svg?style=for-the-badge&logo=vercel&logoColor=white) ![Apache](https://img.shields.io/badge/apache-%23D42029.svg?style=for-the-badge&logo=apache&logoColor=white)
 
 ## 🎨 Design & Prototyping
 ![Canva](https://img.shields.io/badge/Canva-%2300C4CC.svg?style=for-the-badge&logo=Canva&logoColor=white) ![Figma](https://img.shields.io/badge/figma-%23F24E1E.svg?style=for-the-badge&logo=figma&logoColor=white)
